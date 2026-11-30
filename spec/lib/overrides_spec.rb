@@ -10,14 +10,14 @@ checksums = [
     package: "decidim-core",
     files: {
       "/app/views/layouts/decidim/_logo.html.erb" => "e6e7c1e8c1fb3954760c768b9f051b3b",
-      "/app/views/layouts/decidim/_mailer_logo.html.erb" => "8c6978d195e708d7d85ccfe63b710fa8",
+      "/app/views/layouts/decidim/_mailer_logo.html.erb" => "98957c2c401b304e5408973e22bf08f3",
       "/app/views/layouts/decidim/mailer.html.erb" => "6a08103c75e5db737a38cd365428a177"
     }
   }, {
     package: "decidim-conferences",
     files: {
-      "/app/views/decidim/conferences/conference_program/show.html.erb" => "3ac67685fe8a8f7efcce0416461e4277",
-      "/app/views/decidim/conferences/conferences/show.html.erb" => "16ff68b3c8208f93813f8f6354528c17",
+      "/app/views/decidim/conferences/conference_program/show.html.erb" => "53f31ea229b5534013c47c700dcda29b",
+      "/app/views/decidim/conferences/conferences/show.html.erb" => "d8244b43d93c792962b2114f6e488b09",
       "/app/views/decidim/conferences/conferences/_conference_hero.html.erb" => "c49e3bfd348285ea3fcd6abcd00cf350"
     }
   }, {
@@ -30,11 +30,11 @@ checksums = [
     files: {
       # The only change for controllers is the full namespace for the parent class as it didn't resolved it well when it
       # was just ApplicationController
-      "/app/controllers/decidim/direct_verifications/verification/admin/authorizations_controller.rb" => "5b713aa72da2ba5e4f0fefa840816004",
+      "/app/controllers/decidim/direct_verifications/verification/admin/authorizations_controller.rb" => "0df842e7a83484415c4e212455319295",
       "/app/controllers/decidim/direct_verifications/verification/admin/direct_verifications_controller.rb" => "dfe29d5353030989c07866d37b794157",
       "/app/controllers/decidim/direct_verifications/verification/admin/imports_controller.rb" => "43852a21a6aca14404c2959bb70bdb19",
       "/app/controllers/decidim/direct_verifications/verification/admin/stats_controller.rb" => "a0c4ae48b1372ea5d37aae0112c9c826",
-      "/app/controllers/decidim/direct_verifications/verification/admin/user_authorizations_controller.rb" => "705d2ef9a0c33ad68899b28c4b1dc42d"
+      "/app/controllers/decidim/direct_verifications/verification/admin/user_authorizations_controller.rb" => "e6a1254e30fd79b0ad7788455d610bbe"
     }
   }
 ]
