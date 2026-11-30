@@ -31,16 +31,17 @@ checksums = [
       # The only change for controllers is the full namespace for the parent class as it didn't resolved it well when it
       # was just ApplicationController
       "/app/controllers/decidim/direct_verifications/verification/admin/authorizations_controller.rb" => "0df842e7a83484415c4e212455319295",
-      "/app/controllers/decidim/direct_verifications/verification/admin/direct_verifications_controller.rb" => "dfe29d5353030989c07866d37b794157",
+      "/app/controllers/decidim/direct_verifications/verification/admin/direct_verifications_controller.rb" => "84cfe6c174fa96805cb210c6c4509e77",
       "/app/controllers/decidim/direct_verifications/verification/admin/imports_controller.rb" => "43852a21a6aca14404c2959bb70bdb19",
       "/app/controllers/decidim/direct_verifications/verification/admin/stats_controller.rb" => "a0c4ae48b1372ea5d37aae0112c9c826",
-      "/app/controllers/decidim/direct_verifications/verification/admin/user_authorizations_controller.rb" => "e6a1254e30fd79b0ad7788455d610bbe"
+      "/app/controllers/decidim/direct_verifications/verification/admin/user_authorizations_controller.rb" => "074e4596611ff90799f4ac82f0538e73"
     }
   }
 ]
 
 describe "Overridden files", type: :view do
   checksums.each do |item|
+    # rubocop:disable RSpec/LeakyLocalVariable
     spec = Gem::Specification.find_by_name(item[:package])
 
     item[:files].each do |file, signature|
@@ -50,6 +51,7 @@ describe "Overridden files", type: :view do
         expect(md5("#{spec.gem_dir}#{file}")).to eq(signature)
       end
     end
+    # rubocop:enable RSpec/LeakyLocalVariable
   end
 
   private

@@ -4,22 +4,23 @@ source "https://rubygems.org"
 
 ruby RUBY_VERSION
 
-DECIDIM_VERSION = "0.31.9"
+DECIDIM_VERSION = "0.32.3"
 
 gem "decidim", DECIDIM_VERSION
 gem "decidim-conferences", DECIDIM_VERSION
 gem "decidim-initiatives", DECIDIM_VERSION
 
-gem "decidim-decidim_awesome", git: "https://github.com/decidim-ice/decidim-module-decidim_awesome", branch: "release/0.31-stable"
-gem "decidim-direct_verifications", git: "https://github.com/Platoniq/decidim-verifications-direct_verifications", branch: "release/0.31-stable"
-gem "decidim-term_customizer", github: "openpoke/decidim-module-term_customizer", branch: "release/0.31-stable"
+# 0.15.x (Decidim 0.32) is not on RubyGems yet; main includes decidim-ice/decidim-module-decidim_awesome#685
+gem "decidim-decidim_awesome", git: "https://github.com/decidim-ice/decidim-module-decidim_awesome", ref: "84a4f38"
+gem "decidim-direct_verifications", git: "https://github.com/Platoniq/decidim-verifications-direct_verifications", branch: "release/0.32-stable"
+gem "decidim-term_customizer", github: "openpoke/decidim-module-term_customizer", branch: "main"
 
 gem "appsignal"
 gem "bootsnap", "~> 1.4"
 gem "health_check"
 gem "sentry-rails"
 gem "sentry-ruby"
-gem "sidekiq", "~> 6.0"
+gem "sidekiq", "~> 7.3"
 gem "sidekiq-cron"
 
 # bug in version 1.9
@@ -43,7 +44,7 @@ group :development do
   gem "rubocop-faker"
 
   gem "listen", "~> 3.1"
-  gem "web-console", "~> 3.5"
+  gem "web-console", "~> 4.2"
 
   gem "capistrano", "~> 3.14"
   gem "capistrano-bundler"
